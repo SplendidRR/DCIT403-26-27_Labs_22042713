@@ -1,0 +1,2 @@
+An intelligent agent is an autonomous system that perceives its environment, processes information, and takes actions to achieve its goals.
+Usage(completion_tokens=95, prompt_tokens=90, total_tokens=185, completion_tokens_details=CompletionTokensDetailsWrapper(accepted_prediction_tokens=None, audio_tokens=None, reasoning_tokens=62, rejected_prediction_tokens=None, text_tokens=None, image_tokens=None, video_tokens=None), prompt_tokens_details=None, queue_time=0.339313189, prompt_time=0.00661999, completion_time=0.10498065, total_time=0.11160064)
