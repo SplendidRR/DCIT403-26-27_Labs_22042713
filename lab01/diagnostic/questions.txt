@@ -1,0 +1,3 @@
+What is an intelligent agent?
+What does PEAS stand for?
+Name one environment property.
