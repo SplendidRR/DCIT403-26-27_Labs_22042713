@@ -1,0 +1,8 @@
+Question: Hello! How are you today?
+Thought: Thought: The user is greeting me. As a ReAct agent at Makola Market, I should respond politely and ask how I can help them with their trading needs today.
+Action: finish
+Action Input: Hello! I am doing well, thank you. How can I help you with your trading at Makola Market today?
+Action: finish
+Action Input: Hello! I am doing well, thank you. How can I help you with your trading at Makola Market today?
+
+✅ Final Answer: Hello! I am doing well, thank you. How can I help you with your trading at Makola Market today?

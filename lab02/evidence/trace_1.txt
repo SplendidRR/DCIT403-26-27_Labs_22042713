@@ -1,0 +1,14 @@
+Question: I have GHS 1,200. I want 4 bags of rice at GHS 185 each and 3 gallons of oil at GHS 95 each. How much will I have left?
+Thought: Thought: I need to calculate the total cost of 4 bags of rice at GHS 185 each and 3 gallons of oil at GHS 95 each, and then subtract that total from GHS 1,200 to find out how much money is left.
+Action: calculator
+Action Input: 1200 - (4*185 + 3*95)
+Action: calculator
+Action Input: 1200 - (4*185 + 3*95)
+Observation: 175
+Thought: Thought: I have calculated the remaining amount using the calculator. The result is GHS 175. I am now ready to provide the final answer.
+Action: finish
+Action Input: You will have GHS 175 left after buying 4 bags of rice and 3 gallons of oil.
+Action: finish
+Action Input: You will have GHS 175 left after buying 4 bags of rice and 3 gallons of oil.
+
+✅ Final Answer: You will have GHS 175 left after buying 4 bags of rice and 3 gallons of oil.
